@@ -8,7 +8,7 @@ import Button from "./Button";
 export function Header() {
     return (
         <header className="w-full flex justify-between p-5 items-center border-b border-b-gray-300">
-            <p>
+            <p className="font-bold">
                 حساب درآمد ویژه
             </p>
             <div className="space-x-3">

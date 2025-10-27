@@ -1,13 +1,30 @@
 @import "tailwindcss";
 
-:root {
-}
+:root {}
 
-@theme inline {
-}
+@theme inline {}
+
 /* 
 @media (prefers-color-scheme: dark) {
 } */
 
-body {
+body {}
+
+
+div.swiper-pagination.swiper-pagination-clickable.swiper-pagination-bullets.swiper-pagination-horizontal {
+  height: 50px;
+}
+.mySwiper .swiper-pagination {
+  display: flex;
+  width: 100%;
+  align-items: center !important;
+  justify-content: center !important;
+  position: absolute !important;
+  top: 0 !important;
+}
+
+.mySwiper .swiper-pagination-bullet-active {
+  background-color: #ff8904;
+  width: 20px !important;
+  border-radius: 55px !important;
 }
