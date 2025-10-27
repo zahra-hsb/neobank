@@ -17,7 +17,7 @@ const SliderSection = () => {
         console.log("Balance has reloaded")
     }
     return (
-        <section className="">
+        <section className="pr-6">
             <Swiper pagination={{
                 clickable: true,
                 renderBullet: (_, className) => {
