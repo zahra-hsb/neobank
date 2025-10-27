@@ -9,7 +9,7 @@ const Button = ({
     className?: string;
 }) => {
     return (
-        <button className={`p-2 rounded-lg border  border-gray-300 ${className}`}>
+        <button className={`p-2 rounded-lg border hover:shadow duration-300 border-gray-300 cursor-pointer ${className}`}>
             {children}
         </button>
     )

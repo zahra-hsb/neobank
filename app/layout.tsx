@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/shared/Header";
+import FixedBar from "@/components/shared/FixedBar";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -28,9 +29,10 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <section className="max-w-lvh! mx-auto">
+        <section className="max-w-lvh! mx-auto relative">
           <Header />
           {children}
+          <FixedBar />
         </section>
       </body>
     </html>
